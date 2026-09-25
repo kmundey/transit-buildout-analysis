@@ -1,0 +1,7 @@
+data/access_across_america/raw/*.csv filter=lfs diff=lfs merge=lfs -text
+data/access_across_america/raw/*.gpkg filter=lfs diff=lfs merge=lfs -text
+data/access_across_america/raw/*.shp filter=lfs diff=lfs merge=lfs -text
+data/access_across_america/raw/*.shx filter=lfs diff=lfs merge=lfs -text
+data/access_across_america/raw/*.dbf filter=lfs diff=lfs merge=lfs -text
+data/access_across_america/raw/*.prj filter=lfs diff=lfs merge=lfs -text
+data/access_across_america/raw/*.cpg filter=lfs diff=lfs merge=lfs -text
