@@ -1,5 +1,5 @@
 Specification,Unit,Estimate,CI low,CI high,p-value,Tracts
-"DiD, % change above control places (log)",%,8.398,-9.708,30.135,0.387,56
-"DiD, extra jobs reachable per tract (levels)",jobs,4243.089,1840.714,6645.464,0.001,56
-DiD (log) without the 2 largest-gain tracts overall,%,15.681,-1.589,35.983,0.077,54
-DiD (log) without the 2 largest-gain Phase 1 tracts,%,2.729,-13.521,22.031,0.759,54
+"DiD, % change above control places (log)",%,5.917,-12.203,27.778,0.548,56
+"DiD, extra jobs reachable per tract (levels)",jobs,4256.464,1868.08,6644.848,0.0,56
+DiD (log) without the 2 largest-gain tracts overall,%,13.278,-4.083,33.782,0.142,54
+DiD (log) without the 2 largest-gain Phase 1 tracts,%,0.271,-16.0,19.693,0.976,54
