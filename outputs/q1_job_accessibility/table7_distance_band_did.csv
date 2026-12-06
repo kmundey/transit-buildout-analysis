@@ -1,0 +1,4 @@
+Phase 1 tracts,Tracts,DiD % vs control,CI low,CI high,p-value
+Within 0.5 mile of a station,4,20.649,0.803,44.402,0.041
+Farther (tract touches the 1-mile ring),16,2.525,-16.611,26.052,0.813
+All Phase 1 tracts (as in Table 2),20,5.917,-12.203,27.778,0.548

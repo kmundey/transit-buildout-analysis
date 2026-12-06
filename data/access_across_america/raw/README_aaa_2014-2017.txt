@@ -1,4 +1,4 @@
-# Dataset Description (2014-2017 Access Across America Transit)
+# Dataset Description (shapefiles access across america)
 
 This dataset provides a summary of the worker-weighted access by different census geography levels and travel times for the state. The worker-weighted access here represents the number of jobs a person can reach at 8am from a specific census area within a given travel time threshold. The travel time threshold are in integer seconds, at intervals from 300 (5 min) to 3600 (1 hour).
 
